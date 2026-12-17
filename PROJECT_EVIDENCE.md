@@ -1,5 +1,3 @@
 # Project evidence
 
-Inspected phishing_detector.py, inference.py and kafka_utils.py contain only placeholder comments. Do not claim working BERT inference or Kafka processing based on these files. Other service implementations and tests require review.
-
-AI-assisted audit; no runtime results or original authorship verified.
+The offline EML parser checks sender and reply domains, attachment extensions and link targets. Synthetic tests cover a benign message, three concurrent indicators and empty input. No live email or model accuracy was evaluated. The model and messaging integration files remain scaffolding. AI-assisted restoration pending review.

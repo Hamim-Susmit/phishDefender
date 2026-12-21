@@ -1,0 +1,18 @@
+# Local email inputs and derived reports
+*.eml
+*.mbox
+*.msg
+emails*.csv
+email_insights.json
+
+# Local credentials and caches
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+token.pickle
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
